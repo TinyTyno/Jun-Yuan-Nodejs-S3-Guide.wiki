@@ -20,5 +20,6 @@ const params = {
 };
 
 const command = new PutObjectCommand(params);
+
 await s3Client.send(command);
 ```
