@@ -13,10 +13,9 @@ const s3Client = new S3Client({
 
 // Set the parameters
 const params = {
-    Bucket: process.env.BUCKET_NAME,
-    Key: uuid,
-    Body: fileBuffer,
-    ContentType: file.mimetype,
+    Bucket: //Bucket Name,
+    Key: //Object Key,
+    Body: //Object Value,   
 };
 
 const command = new PutObjectCommand(params);
