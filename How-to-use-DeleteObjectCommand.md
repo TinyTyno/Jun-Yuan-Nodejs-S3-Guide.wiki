@@ -13,8 +13,8 @@ const s3Client = new S3Client({
 
 //Set the parameters
 const params = {
-    Bucket: process.env.BUCKET_NAME,
-    Key: imageUUID
+    Bucket: //Bucket Name,
+    Key: //Object Key
 };
 
 //Command to delete the object
